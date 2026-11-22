@@ -8,13 +8,13 @@ help_page: https://github.com/ellie-commons/sequeler/issues
 bugtracker: https://github.com/ellie-commons/sequeler/issues
 dist: flatpak
 screenshots:
-  - https://raw.githubusercontent.com/ellie-commons/sequeler/v0.9.0/data/assets/screenshots/database-light.png
+  - https://flatpak.elementaryos.org/repo/media/io/github/ellie_commons.sequeler/1e8274a07e8132ff8f25b76d41226191/screenshots/image-1_orig.png
 color:
   primary: "#3f3f3f"
   primary-text: "#fff"
   primary-dark: "#3f3f3f"
   primary-text-dark: "#fff"
-price: false
+price: 25
 releases:
 
 redirect_from: /io.github.ellie_commons.sequeler.desktop/
