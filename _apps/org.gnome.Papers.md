@@ -20,5 +20,6 @@ releases:
 redirect_from: /org.gnome.Papers.desktop/
 ---
 
-<p>A document viewer for the GNOME desktop. You can view, search or annotate documents in many different formats.</p>
+<p>A document viewer for the GNOME desktop. You can view, search or annotate documents in many
+      different formats.</p>
 <p>Papers supports documents in: PDF, DjVu, TIFF, and Comic Books archives (CBR, CBT, CBZ, CB7).</p>
