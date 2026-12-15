@@ -20,4 +20,5 @@ releases:
 redirect_from: /io.elementary.calendar.desktop/
 ---
 
-<p>A slim, lightweight calendar app that syncs and manages multiple calendars in one place, like Google Calendar, Outlook and CalDAV.</p>
+<p>A slim, lightweight calendar app that syncs and manages multiple calendars in one place, like
+      Google Calendar, Outlook and CalDAV.</p>
