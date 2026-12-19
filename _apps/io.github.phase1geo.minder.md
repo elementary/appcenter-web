@@ -8,7 +8,7 @@ help_page: https://phase1geo.github.io/Minder/
 bugtracker: https://github.com/phase1geo/minder/issues/
 dist: flatpak
 screenshots:
-  - https://flatpak.elementaryos.org/repo/media/io/github/phase1geo.minder/a16c1ea2f6a4f00841cbba31a7d70cd4/screenshots/image-1_orig.png
+  - https://flatpak.elementaryos.org/repo/media/io/github/phase1geo.minder/685cf69975f08c5ce642a9b6a6ed4d1a/screenshots/image-1_orig.png
 color:
   primary: "#603461"
   primary-text: "#fff"
@@ -20,11 +20,9 @@ releases:
 redirect_from: /io.github.phase1geo.minder.desktop/
 ---
 
-<p>
-      Use the power of mind-mapping to make your ideas come to life.  Minder provides a mindmap creation and
-      exploration environment that focuses on a clean interface with smooth animations and rich, expressive elements
-      to help capture and organize your ideas quickly and stay in the your flow.
-    </p>
+<p>Use the power of mind-mapping to make your ideas come to life. Minder provides a mindmap creation
+      and exploration environment that focuses on a clean interface with smooth animations and rich,
+      expressive elements to help capture and organize your ideas quickly and stay in the your flow.</p>
 <ul>
 <li>Quickly create visual mind-maps using the keyboard and automatic layout.</li>
 <li>Choose from many tree layout choices.</li>
@@ -38,17 +36,17 @@ redirect_from: /io.github.phase1geo.minder.desktop/
 <li>Quick search of node and connection titles and notes, including filtering options.</li>
 <li>Zoom in or enable focus mode to focus on certain ideas or zoom out to see the bigger picture.</li>
 <li>Enter focus mode to better view and understand portions of the map.</li>
-<li>Quickly brainstorm ideas with the brainstorming interface and worry about where those ideas belong in the
-          mindmap later.</li>
+<li>Quickly brainstorm ideas with the brainstorming interface and worry about where those ideas
+        belong in the mindmap later.</li>
 <li>Unlimited undo/redo of any change.</li>
 <li>Automatically and manual saving supported.</li>
 <li>Colorized node branches.</li>
 <li>Open multiple mindmaps with the use of tabs.</li>
 <li>Built-in and customizable theming.</li>
 <li>Gorgeous animations.</li>
-<li>Import from OPML, FreeMind, Freeplane, PlainText/Markdown (formatted), Outliner, Portable Minder, filesystem
-          and XMind formats.</li>
-<li>Export to CSV, FreeMind, Freeplane, JPEG, BMP, SVG, WebP, Markdown, Mermaid, Mermaid Mindmap, OPML, Org-Mode,
-          Outliner, PDF, PNG, PlainText, filesystem, XMind and yEd formats.</li>
+<li>Import from OPML, FreeMind, Freeplane, PlainText/Markdown (formatted), Outliner, Portable
+        Minder, filesystem and XMind formats.</li>
+<li>Export to CSV, FreeMind, Freeplane, JPEG, BMP, SVG, WebP, Markdown, Mermaid, Mermaid Mindmap,
+        OPML, Org-Mode, Outliner, PDF, PNG, PlainText, filesystem, XMind and yEd formats.</li>
 <li>Printer support.</li>
 </ul>
