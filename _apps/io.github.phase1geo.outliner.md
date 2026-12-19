@@ -8,7 +8,7 @@ help_page: https://phase1geo.github.io/Outliner
 bugtracker: https://github.com/phase1geo/Outliner/issues
 dist: flatpak
 screenshots:
-  - https://flatpak.elementaryos.org/repo/media/io/github/phase1geo.outliner/e2461d63d5fa64950188e904b1821083/screenshots/image-1_orig.png
+  - https://flatpak.elementaryos.org/repo/media/io/github/phase1geo.outliner/efb027aa8e809812312d66920ff70b16/screenshots/image-1_orig.png
 color:
   primary: "#D48E15"
   primary-text: "#000"
@@ -20,11 +20,9 @@ releases:
 redirect_from: /io.github.phase1geo.outliner.desktop/
 ---
 
-<p>
-        Quickly create outlines and export them in a number of useful formats.  Outliner contains powerful features to
-        quickly create, edit, navigate, and search your outlines while using a clean interface to keep you focused on
-        your ideas.
-      </p>
+<p>Quickly create outlines and export them in a number of useful formats. Outliner contains powerful
+      features to quickly create, edit, navigate, and search your outlines while using a clean interface
+      to keep you focused on your ideas.</p>
 <ul>
 <li>Quickly create and navigate outlines using the keyboard or mouse.</li>
 <li>Full support for rich text formatting and/or Markdown formatting.</li>
