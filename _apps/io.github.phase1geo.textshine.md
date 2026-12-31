@@ -8,7 +8,7 @@ help_page: https://github.com/phase1geo/TextShine/wiki
 bugtracker: https://github.com/phase1geo/TextShine/issues
 dist: flatpak
 screenshots:
-  - https://flatpak.elementaryos.org/repo/media/io/github/phase1geo.textshine/bd55f83e812cff24aa3d95dccc0adb2d/screenshots/image-1_orig.png
+  - https://flatpak.elementaryos.org/repo/media/io/github/phase1geo.textshine/7984bcf473d2d9951b4f79d6d08e8f09/screenshots/image-1_orig.png
 color:
   primary: "#fff394"
   primary-text: "#000"
@@ -20,19 +20,13 @@ releases:
 redirect_from: /io.github.phase1geo.textshine.desktop/
 ---
 
-<p>
-        Easily paste text from the clipboard or load text from a file, modify the text
-        with loads of built-in text actions and user-created custom text workflows, and
-        save the changes to the clipboard or to a file.
-      </p>
-<p>
-        In addition to the built-in actions, TextShine allows you to create and test
-        custom text conversion workflows. These custom workflows can then be used in the
-        same way that built-in actions are used within the application.
-      </p>
-<p>
-        Key features include the following:
-      </p>
+<p>Easily paste text from the clipboard or load text from a file, modify the text with loads of
+      built-in text actions and user-created custom text workflows, and save the changes to the clipboard
+      or to a file.</p>
+<p>In addition to the built-in actions, TextShine allows you to create and test custom text conversion
+      workflows. These custom workflows can then be used in the same way that built-in actions are used
+      within the application.</p>
+<p>Key features include the following:</p>
 <ul>
 <li>Load text from clipboard or from a file.</li>
 <li>Save text back to clipboard, to the same file or to a new file.</li>

@@ -8,7 +8,7 @@ help_page: https://phase1geo.github.io/Minder/
 bugtracker: https://github.com/phase1geo/minder/issues/
 dist: flatpak
 screenshots:
-  - https://flatpak.elementaryos.org/repo/media/io/github/phase1geo.minder/685cf69975f08c5ce642a9b6a6ed4d1a/screenshots/image-1_orig.png
+  - https://flatpak.elementaryos.org/repo/media/io/github/phase1geo.minder/71db1bb29ac8106903dcabdbfb6fbec8/screenshots/image-1_orig.png
 color:
   primary: "#603461"
   primary-text: "#fff"
